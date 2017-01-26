@@ -1,1 +1,1 @@
-Welcome to the vaadin-grid wiki!
+[Migration from 1.* to 2.0](https://github.com/vaadin/vaadin-grid/wiki/Migration-from-1.*-to-2.0)
