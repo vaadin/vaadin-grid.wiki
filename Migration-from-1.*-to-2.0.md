@@ -30,7 +30,7 @@
 
 #### `disabled` **Removed**
 
-### `footer` **Removed**
+#### `footer` **Removed**
 - Use `<template class="footer">` to customize and access footer cell contents.
 
 #### `frozenColumns` **Removed**
@@ -58,18 +58,34 @@
 #### `visibleRows` **Removed**
 
 # Methods
-- addColumn removed
-- cellClassGenerator removed
-- getItem removed
-- refreshItems renamed
-- removeColumn removed
-- rowClassGenerator removed
-- rowDetailsGenerator removed
-- scrollToEnd removed
-- scrollToRow removed
-- scrollToStart removed
-- setRowDetailsVisible removed
-- then removed
+#### `addColumn` **Removed**
+- To add columns dynamically, append `<vaadin-grid-column>` elements under `<vaadin-grid>`.
+
+#### `cellClassGenerator` **Removed**
+- To customize cell contents, apply custom classes to elements inside cell templates.
+
+#### `getItem` **Removed**
+- To fetch a specific item from your data source, use a data source provided method.
+
+#### `refreshItems` **Renamed**
+- Use `clearCache()` to clear the cached pages and reload data from data source.
+
+#### `removeColumn` **Removed**
+- To remove columns dynamically, remove `<vaadin-grid-column>` elements from under `<vaadin-grid>`.
+
+#### `rowClassGenerator` **Removed**
+- To customize cell contents, apply custom classes to elements inside cell templates.
+
+#### `rowDetailsGenerator` **Removed**
+- Use `<template class="row-details">` to customize the row detail cell contents.
+
+#### `scrollToEnd` **Removed**
+#### `scrollToRow` **Removed**
+#### `scrollToStart` **Removed**
+#### `setRowDetailsVisible` **Removed**
+- Use `{{expanded}}` template variable or modify `expandedItems` property.
+
+#### `then` **Removed**
 
 # Events
 - column-order-changed removed
