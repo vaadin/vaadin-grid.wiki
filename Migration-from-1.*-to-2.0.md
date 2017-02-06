@@ -88,10 +88,25 @@
 #### `then` **Removed**
 
 # Events
-- column-order-changed removed
-- column-resized removed
-- detailed-event removed
-- selection-mode-changed removed
-- sort-order-changed removed
+#### `column-order-changed` **Removed**
 
-# Column API changes
+
+#### `column-resized` **Removed**
+- Listen to `column-width-changed` for column width notifications.
+
+#### `detailed-event` **Removed**
+
+#### `selection-mode-changed` **Removed**
+#### `sort-order-changed` **Removed**
+
+
+# Column Changes
+
+## Multiple Header Rows
+## Sorting and Filtering
+
+
+# Data Source Changes
+
+# Selection Changes
+
