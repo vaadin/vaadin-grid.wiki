@@ -14,25 +14,48 @@
 - Alternatively, use `--vaadin-grid-footer-cell` to apply height to all footer cells.
 
 #### `--vaadin-grid-selected-row-cell` **Renamed**
-– Use `--vaadin-grid-body-row-selected-cell` for applying styles to body cells on selected rows.
+- Use `--vaadin-grid-body-row-selected-cell` for applying styles to body cells on selected rows.
 
 #### `--vaadin-grid-row-cell` **Renamed**
-– Use `--vaadin-grid-body-cell` for applying styles to body cells.
+- Use `--vaadin-grid-body-cell` for applying styles to body cells.
 
 #### `--vaadin-grid-row-stripe-cell` **Renamed**
 - Use `--vaadin-grid-body-row-odd-cell` for applying styles to body cells on odd rows.
 
 ## Properties and Attributes
-- columns removed
-- detailedEvents removed
-- disabled removed
-- footer removed
-- frozenColumns removed
-- header removed
-- items changed
-- selection removed
-- sortOrder removed
-- visibleRows removed
+#### `columns` **Removed**
+- To modify columns dynamically, add and remove `<vaadin-grid-column>` elements under `<vaadin-grid>`.
+
+#### `detailedEvents` **Removed**
+
+#### `disabled` **Removed**
+
+### `footer` **Removed**
+- Use `<template class="footer">` to customize and access footer cell contents.
+
+#### `frozenColumns` **Removed**
+- Use `frozen` property on `<vaadin-grid-column>` to freeze columns.
+
+#### `header` **Removed**
+- Use `<template class="header">` to customize and access header cell contents.
+
+#### `items` **Changed**
+- Use `items` to add an array data source.
+- Use `dataSource` to add a function data source.
+
+#### `selection` **Changed**
+- Use `{{selected}}` template variable and `selectedItems` array to modify selection.
+  - `selectedItems` contains items instead of indexes.
+  - `grid.push('selectedItems', item)`, `grid.pop('selectedItems')`, `grid.splice('selectedItems' ...)` can be used.
+  - `selectItem(item)` and `deselectItem(item)` are also available.
+- Use `selectedItems.length` for the size of the selection.
+- Assign an empty array to `selectedItems` to clear the selection.
+- Copy `items` to `selectedItems` to select all items.
+
+#### `sortOrder` **Removed**
+- Use `<vaadin-grid-sorter>` elements to access and control sorting.
+
+#### `visibleRows` **Removed**
 
 # Methods
 - addColumn removed
@@ -55,3 +78,4 @@
 - selection-mode-changed removed
 - sort-order-changed removed
 
+# Column API changes
