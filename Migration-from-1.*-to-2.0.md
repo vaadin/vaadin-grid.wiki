@@ -27,6 +27,8 @@
 - To modify columns dynamically, add and remove `<vaadin-grid-column>` elements under `<vaadin-grid>`.
 
 #### `detailedEvents` **Removed**
+- Originally targeted to be used together with `<vaadin-context-menu>` – in 2.0 you are able access the contents more flexibly, in case needed. 
+- See [Live Examples](https://jsfiddle.net/Saulis/nrc0atd1/)
 
 #### `disabled` **Removed**
 
@@ -110,6 +112,7 @@
 - Use `{{expanded}}` template variable or modify `expandedItems` property.
 
 #### `then` **Removed**
+- In `<vaadin-grid>` 1.x, `then()` was used to wait until some asynchronous actions, like reading column information from DOM were completed. In 2.0, columns are read synchronously from DOM, and for every asynchronous action there is a callback or an event.
 
 # Events
 #### `column-order-changed` **Removed**
