@@ -83,7 +83,7 @@
 
 # Methods
 #### `addColumn` **Removed**
-- To add columns dynamically, append `<vaadin-grid-column>` elements under `<vaadin-grid>`.
+- To add columns dynamically, append `<vaadin-grid-column>` elements inside `<vaadin-grid>`.
 
 #### `cellClassGenerator` **Removed**
 - To customize cell contents, apply custom classes to elements inside cell templates.
