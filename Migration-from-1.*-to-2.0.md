@@ -35,6 +35,20 @@
 
 #### `frozenColumns` **Removed**
 - Use `frozen` property on `<vaadin-grid-column>` to freeze columns.
+```html
+<vaadin-grid>
+  <vaadin-grid-column frozen>
+    ...
+  </vaadin-grid-column>
+  <vaadin-grid-column>
+    ...
+  </vaadin-grid-column>
+  ...
+</vaadin-grid>
+```
+- `frozen` can be also applied on `<vaadin-grid-column-group`> elements.
+- Columns marked with `frozen` are frozen in-place – to get an expected outcome, freeze columns starting from left.
+- See [Live Example](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/demo/columns.html#freezing-columns)
 
 #### `header` **Removed**
 - Use `<template class="header">` to customize and access header cell contents.
