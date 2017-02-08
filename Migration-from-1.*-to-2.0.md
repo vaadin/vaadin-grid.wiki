@@ -32,6 +32,16 @@
 
 #### `footer` **Removed**
 - Use `<template class="footer">` to customize and access footer cell contents.
+```html
+<vaadin-grid>
+  <vaadin-grid-column>
+    ...
+    <template class="footer">
+      <div>Total Number of 100</div>
+    </template>
+  </vaadin-grid-column>
+</vaadin-grid>
+```
 
 #### `frozenColumns` **Removed**
 - Use `frozen` property on `<vaadin-grid-column>` to freeze columns.
@@ -48,7 +58,7 @@
 ```
 - `frozen` can be also applied on `<vaadin-grid-column-group`> elements.
 - Columns marked with `frozen` are frozen in-place – to get an expected outcome, freeze columns starting from left.
-- See [Live Example](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/demo/columns.html#freezing-columns)
+- See [Live Example](https://jsfiddle.net/Saulis/pdedfzsk/)
 
 #### `header` **Removed**
 - Use `<template class="header">` to customize and access header cell contents.
