@@ -27,7 +27,7 @@
 - To modify columns dynamically, add and remove `<vaadin-grid-column>` elements under `<vaadin-grid>`.
 
 #### `detailedEvents` **Removed**
-- Originally targeted to be used together with `<vaadin-context-menu>` – in 2.0 you are able access the contents more flexibly, in case needed. 
+- `detailsEvents` was originally targeted to be used together with `<vaadin-context-menu>` – in 2.0 you are able access the contents more flexibly, so there isn't a need for this event anymore.
 - See [Live Examples](https://jsfiddle.net/Saulis/nrc0atd1/)
 
 #### `disabled` **Removed**
