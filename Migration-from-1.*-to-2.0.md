@@ -64,6 +64,14 @@
 
 #### `header` **Removed**
 - Use `<template class="header">` to customize and access header cell contents.
+```html
+<vaadin-grid>
+  <vaadin-grid-column>
+    ...
+    <template class="header">First Name</template>
+  </vaadin-grid-column>
+</vaadin-grid>
+```
 
 #### `items` **Changed**
 - Use `items` to add an array data source.
