@@ -92,6 +92,7 @@
 - Use `selectedItems.length` for the size of the selection.
 - Assign an empty array to `selectedItems` to clear the selection.
 - Copy `items` to `selectedItems` to select all items.
+- See [Live Example](https://jsfiddle.net/Saulis/sse7d93h/)
 
 #### `sortOrder` **Removed**
 - Use `<vaadin-grid-sorter>` elements to access and control sorting.
