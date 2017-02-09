@@ -25,6 +25,7 @@
 ## Properties and Attributes
 #### `columns` **Removed**
 - To modify columns dynamically, add and remove `<vaadin-grid-column>` elements under `<vaadin-grid>`.
+- See [Live Example](https://jsfiddle.net/Saulis/sbg04abn/)
 
 #### `detailedEvents` **Removed**
 - `detailsEvents` was originally targeted to be used together with `<vaadin-context-menu>` – in 2.0 you are able access the contents more flexibly, so there isn't a need for this event anymore.
