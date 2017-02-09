@@ -74,8 +74,14 @@
 ```
 
 #### `items` **Changed**
-- Use `items` to add an array data source.
-- Use `dataSource` to add a function data source.
+- Use `items` to add an array data source. Works similarly to 1.x.
+```html
+<iron-ajax url="https://randomuser.me/" last-response="{{response}}" auto></iron-ajax>
+<vaadin-grid items="[[response.results]]">
+  ...
+</vaadin-grid>
+```
+- Use `dataProvider` (`dataSource` in `v2.0.0-alpha2` or older) in later to add a function data source. Remember to set also the `size` property to reflect the size of the dataset.
 
 #### `selection` **Changed**
 - Use `{{selected}}` template variable and `selectedItems` array to modify selection.
