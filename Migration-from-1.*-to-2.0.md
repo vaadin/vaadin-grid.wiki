@@ -105,6 +105,7 @@
 # Methods
 #### `addColumn` **Removed**
 - To add columns dynamically, append `<vaadin-grid-column>` elements inside `<vaadin-grid>`.
+- See [`columns`](#columns-removed)
 
 #### `cellClassGenerator` **Removed**
 - To customize cell contents, apply custom classes to elements inside cell templates.
