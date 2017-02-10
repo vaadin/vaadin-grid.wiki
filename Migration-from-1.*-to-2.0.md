@@ -109,6 +109,7 @@
 
 #### `cellClassGenerator` **Removed**
 - To customize cell contents, apply custom classes to elements inside cell templates.
+- See [Live Example](https://jsfiddle.net/Saulis/qn7eut39/)
 
 #### `getItem` **Removed**
 - Loaded items can be accessed directly from `selectedItems`, `expandedItems` or through event listeners in the cells. See [Live Example](https://jsfiddle.net/Saulis/akg8swr8/)
@@ -122,6 +123,8 @@
 
 #### `rowClassGenerator` **Removed**
 - To customize cell contents, apply custom classes to elements inside cell templates.
+- For adding "striped" row styles, you can use the `--vaadin-grid-body-row-odd-cell` mixin.
+- See [Live Example](https://jsfiddle.net/Saulis/qn7eut39/)
 
 #### `rowDetailsGenerator` **Removed**
 - Use `<template class="row-details">` to customize the row detail cell contents.
