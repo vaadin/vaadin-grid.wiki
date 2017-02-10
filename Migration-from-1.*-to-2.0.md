@@ -1,6 +1,9 @@
-# API Changes
+# [v2.0.0-alpha2 API Documentation](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/)
+# [v2.0.0-alpha2 Demos](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/demo/)
 
-## Styling Mixins
+## API Changes
+
+### Styling Mixins
 #### `--vaadin-grid-row-height` **Removed**
 - Apply the desired cell height to your body cell contents.
 - Alternatively, use `--vaadin-grid-body-cell` to apply height to all body cells.
@@ -102,7 +105,7 @@
 
 #### `visibleRows` **Removed**
 
-# Methods
+### Methods
 #### `addColumn` **Removed**
 - To add columns dynamically, append `<vaadin-grid-column>` elements inside `<vaadin-grid>`.
 - See [`columns`](#columns-removed)
@@ -140,7 +143,7 @@
 #### `then` **Removed**
 - In `<vaadin-grid>` 1.x, `then()` was used to wait until some asynchronous actions, like reading column information from DOM were completed. In 2.0, columns are read synchronously from DOM, and for every asynchronous action there is a callback or an event.
 
-# Events
+### Events
 #### `column-order-changed` **Removed**
 
 
@@ -151,15 +154,4 @@
 
 #### `selection-mode-changed` **Removed**
 #### `sort-order-changed` **Removed**
-
-
-# Column Changes
-
-## Multiple Header Rows
-## Sorting and Filtering
-
-
-# Data Source Changes
-
-# Selection Changes
 
