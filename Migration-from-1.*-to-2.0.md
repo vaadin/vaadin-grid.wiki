@@ -96,6 +96,9 @@
 
 #### `sortOrder` **Removed**
 - Use `<vaadin-grid-sorter>` elements to access and control sorting.
+- For `items` array, `<vaadin-grid-sorter>` provides built-in sorting.
+- For `dataProvider`, `sortOrder` is provided in options given to the provider function.
+- See [Live Example](https://jsfiddle.net/Saulis/n7c71L8d/)
 
 #### `visibleRows` **Removed**
 
