@@ -120,6 +120,7 @@
 
 #### `removeColumn` **Removed**
 - To remove columns dynamically, remove `<vaadin-grid-column>` elements from under `<vaadin-grid>`.
+- See [`columns`](columns-removed)
 
 #### `rowClassGenerator` **Removed**
 - To customize cell contents, apply custom classes to elements inside cell templates.
@@ -134,6 +135,7 @@
 #### `scrollToStart` **Removed**
 #### `setRowDetailsVisible` **Removed**
 - Use `{{expanded}}` template variable or modify `expandedItems` property.
+- See [Live Example](https://jsfiddle.net/Saulis/fxy9r446/)
 
 #### `then` **Removed**
 - In `<vaadin-grid>` 1.x, `then()` was used to wait until some asynchronous actions, like reading column information from DOM were completed. In 2.0, columns are read synchronously from DOM, and for every asynchronous action there is a callback or an event.
