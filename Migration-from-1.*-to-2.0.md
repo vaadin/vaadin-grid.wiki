@@ -111,6 +111,7 @@
 - To customize cell contents, apply custom classes to elements inside cell templates.
 
 #### `getItem` **Removed**
+- Loaded items can be accessed directly from `selectedItems`, `expandedItems` or through event listeners in the cells. See [Live Example](https://jsfiddle.net/Saulis/akg8swr8/)
 - To fetch a specific item from your data source, use a data source provided method.
 
 #### `refreshItems` **Renamed**
