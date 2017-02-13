@@ -145,8 +145,6 @@
 
 ### Events
 #### `column-order-changed` **Removed**
-
-
 #### `column-resized` **Removed**
 - Listen to `column-width-changed` for column width notifications.
 
@@ -154,4 +152,5 @@
 
 #### `selection-mode-changed` **Removed**
 #### `sort-order-changed` **Removed**
+- Use `<vaadin-grid-sorter>` elements directly.
 
