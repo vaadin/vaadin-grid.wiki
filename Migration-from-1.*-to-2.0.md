@@ -1,6 +1,31 @@
 # [v2.0.0-alpha2 API Documentation](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/)
 # [v2.0.0-alpha2 Demos](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/demo/)
 
+## Notable Changes
+#### Assigning Data
+- `<table>` is not longer used to configure data rows or columns. `<vaadin-grid-column>` are used instead.
+- `items` property is now split into `items` and `dataProvider` properties.
+
+#### Customizing Headers and Footers
+- Instead of defining an inline `<thead>`, use header and footer templates for each `<vaadin-grid-column>.
+- For multirow header and footers, `<vaadin-grid-column-group>` is used.
+
+#### Selection
+- The concept of "Selection Mode" is dropped.
+- Selection is always "enabled", but it needs to be separately defined how user will select rows (i.e. `{{selected}}` variable or tapping on rows)
+- Instead of item indexes, `selectedItems` contains the selected item objects.
+
+#### Data Formatting
+- Instead of renderer functions, templates inside `<vaadin-grid-column>` elements are used.
+
+#### Styling
+- Instead of cell and row class generators, style mixins and custom classes inside templates are used.
+- Template contents are now also available for plain CSS styling, also when native Shadow DOM is used.
+
+#### Row Details
+- Instead of generator functions, row details template is used.
+
+
 ## API Changes
 
 ### Styling Mixins
