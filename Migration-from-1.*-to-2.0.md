@@ -7,7 +7,7 @@
 - `items` property is now split into `items` and `dataProvider` properties.
 
 #### Customizing Headers and Footers
-- Instead of defining an inline `<thead>`, use header and footer templates for each `<vaadin-grid-column>.
+- Instead of defining an inline `<thead>`, header and footer templates for each `<vaadin-grid-column>` is used.
 - For multirow header and footers, `<vaadin-grid-column-group>` is used.
 
 #### Selection
