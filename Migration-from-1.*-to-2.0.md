@@ -7,12 +7,12 @@
 - `items` property is now split into `items` and `dataProvider` properties.
 
 #### Customizing Headers and Footers
-- Instead of defining an inline `<thead>`, header and footer templates for each `<vaadin-grid-column>` is used.
+- Instead of defining a `<thead>` or a `<tfoot>`, header and footer templates are used for each `<vaadin-grid-column>`.
 - For multirow header and footers, `<vaadin-grid-column-group>` is used.
 
 #### Selection
 - The concept of "Selection Mode" is dropped.
-- Selection is always "enabled", but it needs to be separately defined how user will select rows (i.e. `{{selected}}` variable or tapping on rows)
+- Selection is always "enabled", but it needs to be separately defined how user will select rows, see #selection-changed
 - Instead of item indexes, `selectedItems` contains the selected item objects.
 
 #### Data Formatting
