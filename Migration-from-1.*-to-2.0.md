@@ -4,7 +4,7 @@ This document will summarize the biggest differences you need to take into consi
 
 In case you feel there is something missing or you want to ask about, head over to our [Chat](https://gitter.im/vaadin/vaadin-core-elements/).
 
-You can also file issues at the [`<vaadin-grid>` repository](https://github.com/vaadin/vaadin-grid/)
+You can also file issues at the [`<vaadin-grid>` repository](https://github.com/vaadin/vaadin-grid/issues/)
 
 ## Important Links
 ### [v2.0.0-alpha2 API Documentation](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/)
