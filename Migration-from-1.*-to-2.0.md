@@ -12,7 +12,7 @@
 
 #### Selection
 - The concept of "Selection Mode" is dropped.
-- Selection is always "enabled", but it needs to be separately defined how user will select rows, see #selection-changed
+- Selection is always "enabled", but it needs to be separately defined how user will select rows, [see `selection`](#selection-changed)
 - Instead of item indexes, `selectedItems` contains the selected item objects.
 
 #### Data Formatting
