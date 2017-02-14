@@ -1,5 +1,14 @@
-# [v2.0.0-alpha2 API Documentation](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/)
-# [v2.0.0-alpha2 Demos](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/demo/)
+# Migrating from `<vaadin-grid>` 1.x to 2.0
+
+This document will summarize the biggest differences you need to take into consideration when migrating from 1.x to 2.0.
+
+In case you feel there is something missing or you want to ask about, head over to our [Chat](https://gitter.im/vaadin/vaadin-core-elements/).
+
+You can also file issues at the [`<vaadin-grid>` repository](https://github.com/vaadin/vaadin-grid/)
+
+## Important Links
+### [v2.0.0-alpha2 API Documentation](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/)
+### [v2.0.0-alpha2 Demos](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/demo/)
 
 ## Notable Changes
 #### Assigning Data
