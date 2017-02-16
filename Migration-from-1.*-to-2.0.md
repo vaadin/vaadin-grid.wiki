@@ -44,7 +44,7 @@ You can also file issues at the [`<vaadin-grid>` repository](https://github.com/
 
 #### Visual styles
 - The default styling is no longer Material design inspired, but more style agnostic
-- See the styling example [how to make your grid adapt to Material design]((https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/demo/styling.html)
+- See the styling example [how to make your grid adapt to Material design](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/demo/styling.html)
 
 
 ## API Changes
