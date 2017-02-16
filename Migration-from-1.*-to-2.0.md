@@ -25,6 +25,7 @@ You can also file issues at the [`<vaadin-grid>` repository](https://github.com/
 - `flex` property is renamed to `flexGrow`, and it only affects how extra space is distributed for the column. The columns will no longer shrink below their specified width (no flex-shrink behavior), unless resized by the end user.
 - `minWidth` and `maxWidth` properties are removed. The `width` property acts as the minimum width (but does not affect end user resizing).
 - `hidable` property is removed. There is no longer a built-in menu for toggling the visibility of columns. This can be implemented as a custom element (which you can place in the header cells of the grid) which toggles the `hidden` property of the columns.
+- `sortable` property is removed. Place `<vaadin-grid-sorter>` elements inside column header templates instead.
 
 
 #### Selection
