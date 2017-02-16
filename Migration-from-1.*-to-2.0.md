@@ -17,7 +17,15 @@ You can also file issues at the [`<vaadin-grid>` repository](https://github.com/
 
 #### Customizing Headers and Footers
 - Instead of defining a `<thead>` or a `<tfoot>`, header and footer templates are used for each `<vaadin-grid-column>`.
-- For multirow header and footers, `<vaadin-grid-column-group>` is used.
+- For multirow headers and footers, `<vaadin-grid-column-group>` is used.
+
+#### Columns
+ - Every column has an explicit width. The content in the column no longer affects the width. The default width is 100 pixels. The width can be any valid CSS value (percentages for example), unlike in 1.x where it can only be pixels.
+- The `width` property also acts as the flex-basis of the columns, i.e. how the unused horizontal space is distributed among the columns.
+- `flex` property is renamed to `flexGrow`, and it only affects how extra space is distributed for the column. The columns will no longer shrink below their specified width (no flex-shrink behavior), unless resized by the end user.
+ - `minWidth` and `maxWidth` properties are removed. The `width` property acts as the minimum width (but does not affect end user resizing).
+- `hidable` property is removed. There is no longer a built-in menu for toggling the visibility of columns. This can be implemented as a custom element (which you can place in the header cells of the grid) which toggles the `hidden` property of the columns.
+
 
 #### Selection
 - The concept of "Selection Mode" is dropped.
@@ -37,9 +45,6 @@ You can also file issues at the [`<vaadin-grid>` repository](https://github.com/
 #### Visual styles
 - The default styling is no longer Material design inspired, but more style agnostic
 - See the styling example [how to make your grid adapt to Material design]((https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/demo/styling.html)
-
-#### Column collapsing
-- There is no longer a built-in menu for toggling the visibility of columns. This can be implemented as a custom element (which you can place in the header cells of the grid) which toggles the `hidden` property of the columns.
 
 
 ## API Changes
