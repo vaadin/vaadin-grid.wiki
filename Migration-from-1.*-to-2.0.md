@@ -34,6 +34,13 @@ You can also file issues at the [`<vaadin-grid>` repository](https://github.com/
 #### Row Details
 - Instead of generator functions, row details template is used.
 
+#### Visual styles
+- The default styling is no longer Material design inspired, but more style agnostic
+- See the styling example [how to make your grid adapt to Material design]((https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha2/demo/styling.html)
+
+#### Column collapsing
+- There is no longer a built-in menu for toggling the visibility of columns. This can be implemented as a custom element (which you can place in the header cells of the grid) which toggles the `hidden` property of the columns.
+
 
 ## API Changes
 
@@ -187,4 +194,3 @@ You can also file issues at the [`<vaadin-grid>` repository](https://github.com/
 #### `selection-mode-changed` **Removed**
 #### `sort-order-changed` **Removed**
 - Use `<vaadin-grid-sorter>` elements directly.
-
