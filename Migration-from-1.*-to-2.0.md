@@ -7,8 +7,8 @@ In case you feel there is something missing or you want to ask about, head over 
 You can also file issues at the [`<vaadin-grid>` repository](https://github.com/vaadin/vaadin-grid/issues/)
 
 ## Important Links
-### [v2.0.0-alpha3 API Documentation](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha3/)
-### [v2.0.0-alpha3 Demos](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha3/demo/)
+### [v2.0.0-alpha4 API Documentation](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha4/)
+### [v2.0.0-alpha4 Demos](https://cdn.vaadin.com/vaadin-grid/2.0.0-alpha4/demo/)
 
 ## Notable Changes
 #### Assigning Data
